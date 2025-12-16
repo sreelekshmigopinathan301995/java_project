@@ -1,0 +1,117 @@
+@charset "ISO-8859-1";
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f2fd;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #0d47a1;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.table-container {
+    width: 95%;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    padding: 20px;
+    margin-bottom: 60px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th, td {
+    text-align: left;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 16px;
+    color: #333;
+}
+
+th {
+    background-color: #1976d2;
+    color: white;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+tr:hover {
+    background-color: #f5faff;
+    transition: background-color 0.2s ease;
+}
+
+a {
+    text-decoration: none;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+
+.message-box {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.message-box p {
+    margin: 15px 0;
+}
+
+.back-btn {
+    display: block;
+    width: fit-content;
+    padding: 12px 24px;
+    margin: 30px auto;
+    background-color: #1976d2;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #1565c0;
+    cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+    .table-container {
+        padding: 10px;
+    }
+
+    th, td {
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 28px;
+    }
+}

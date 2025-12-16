@@ -1,0 +1,101 @@
+@charset "ISO-8859-1";
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f2fd;
+}
+
+
+.wrap {
+    background: linear-gradient(135deg, #2196F3, #1E88E5);
+    padding: 20px 0;
+    color: white;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.wrap h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+
+.menuItems {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #1976D2;
+    padding: 8px 15px;
+    gap: 5px;
+}
+.menuItems > div {
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    background-color: transparent;
+}
+
+.menuItems > div:hover {
+    background-color: #1565C0;
+    transform: translateY(-2px);
+}
+
+.menuItems a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.search-Container {
+    margin-left: auto; /* Push it to the right */
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+}
+
+.search-Container form {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: auto;
+    max-width: 250px;
+   
+    
+}
+
+.search-Container input[type="text"] {
+    border: none;
+    padding: 8px 14px;
+    font-size: 14px;
+    outline: none;
+    flex: 1;
+    border-radius: 25px 0 0 25px;
+}
+
+.search-Container button {
+    background-color: #2196F3;
+    border: none;
+    padding: 0 12px;
+    cursor: pointer;
+    border-radius: 0 25px 25px 0;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-Container button:hover {
+    background-color: #1976D2;
+}
+
+.search-Container button img {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
